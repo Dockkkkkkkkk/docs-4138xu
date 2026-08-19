@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://resources-ij5u37.date-me.pro/sitemap.xml
